@@ -8,6 +8,11 @@
         "js": ["contentscript.js"],
         "run_at": "document_start"
     }],
-    "web_accessible_resources": ["lib.js", "injected.js"],
-    "manifest_version": 2
+	"web_accessible_resources": [
+        {
+            "resources": ["lib.js", "injected.js"],
+            "matches": ["<all_urls>"]
+        }
+	],
+    "manifest_version": 3
 }
